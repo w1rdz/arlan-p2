@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Арлан Балапан</title>
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<div class="noise"></div>
+	<div class="blob one" aria-hidden="true"></div>
+	<div class="blob two" aria-hidden="true"></div>
+	<div class="blob three" aria-hidden="true"></div>
+
+	<header>
+		<nav class="container nav">
+	<div class="brand">
+		<img src="./images/photo_2026-02-19_19-41-49.jpg" class="avatar-small" />
+		Арлан<span>Ж</span>
+	</div>
+
+	<ul class="nav-links">
+		<li><a href="index.html">Главная</a></li>
+		<li><a href="about.html">Обо мне</a></li>
+		<li><a href="projects.html">Проекты</a></li>
+		<li><a href="contact.html">Контакты</a></li>
+	</ul>
+
+	<button id="theme-toggle" class="btn secondary">🌙</button>
+</nav>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container hero-wrap">
+				<div class="reveal">
+					<div class="tag">⚡ Делаю стильные и быстрые сайты</div>
+					<h1>Привет, я <span class="grad">Арлан</span><br />Web Developer & UI Enthusiast</h1>
+					<p>
+						Создаю современные интерфейсы с фокусом на красоту, удобство и результат.
+						Люблю чистую верстку, анимации и продуманный UX.
+					</p>
+					<div class="actions">
+						<a href="#projects" class="btn primary">Смотреть проекты</a>
+						<a href="#contact" class="btn secondary">Связаться со мной</a>
+					</div>
+				</div>
+
+				<div class="hero-card reveal">
+				<div class="avatar-container">
+					<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Портрет Арлана" class="avatar-large" />
+				</div>
+					<div class="stats">
+						<div class="stat">
+							<strong class="count" data-target="35">0</strong>
+							Проектов
+						</div>
+						<div class="stat">
+							<strong class="count" data-target="4">0</strong>
+							Года опыта
+						</div>
+						<div class="stat">
+							<strong class="count" data-target="100">0</strong>
+							% Отдачи
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="container reveal">
+			<h2 class="section-title">Обо мне</h2>
+			<p class="section-sub">
+				Я фронтенд-разработчик, который превращает идеи в живые и выразительные веб-продукты.
+				От лендинга до полноценного интерфейса — делаю аккуратно, быстро и со вкусом.
+			</p>
+			<div class="grid">
+				<article class="card">
+					<h3>UI/UX Подход</h3>
+					<p>Всегда начинаю с логики пользователя: путь, эмоция, цель и только потом код.</p>
+				</article>
+				<article class="card">
+					<h3>Технологии</h3>
+					<p>HTML, CSS, JavaScript, React, адаптивная верстка, анимации и оптимизация.</p>
+				</article>
+				<article class="card">
+					<h3>Результат</h3>
+					<p>Чистый дизайн + быстрая загрузка + удобное взаимодействие = сильный продукт.</p>
+				</article>
+			</div>
+		</section>
+
+		<section id="projects" class="container reveal">
+			<h2 class="section-title">Избранные проекты</h2>
+			<p class="section-sub">Несколько работ, где я совмещал визуал, логику и анимации.</p>
+			<div class="grid">
+				<article class="card">
+					<h3>Neon Store</h3>
+					<p>E-commerce лендинг с интерактивными карточками, фильтрами и плавными переходами.</p>
+				</article>
+				<article class="card">
+					<h3>Travel Flow</h3>
+					<p>Сервис бронирования с акцентом на удобный процесс выбора и минимум лишних шагов.</p>
+				</article>
+				<article class="card">
+					<h3>Fit Dashboard</h3>
+					<p>Личный кабинет с графиками, динамикой прогресса и кастомной системой компонентов.</p>
+				</article>
+			</div>
+		</section>
+
+		<section id="skills" class="container reveal">
+			<h2 class="section-title">Скиллы</h2>
+			<p class="section-sub">Инструменты, с которыми работаю ежедневно.</p>
+			<div class="skills">
+				<div class="chip">HTML5 / Семантика</div>
+				<div class="chip">CSS3 / Адаптив / Grid</div>
+				<div class="chip">JavaScript (ES6+)</div>
+				<div class="chip">React / SPA</div>
+				<div class="chip">Figma to Code</div>
+				<div class="chip">Performance / SEO</div>
+			</div>
+		</section>
+
+		<section id="contact" class="container reveal">
+			<h2 class="section-title">Контакты</h2>
+			<div class="contact-box">
+				<p>
+					Если нужен стильный сайт, лендинг или интерфейс продукта — пиши, обсудим задачу и сделаем мощно.
+				</p>
+				<div class="actions">
+					<a class="btn primary" href="mailto:youremail@example.com">youremail@example.com</a>
+					<a class="btn secondary" href="https://t.me/username" target="_blank" rel="noreferrer">Telegram</a>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="container">© <span id="year"></span> Арлан Жумабаев. Сделано с душой и вниманием к деталям.</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
